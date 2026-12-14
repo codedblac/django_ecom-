@@ -15,7 +15,8 @@ def cart_summary(request):
 
 
 def cart_add(request):
-	# Get the cart
+	# Get the cart   
+	
 	cart = Cart(request)
 	# test for POST
 	if request.POST.get('action') == 'post':
